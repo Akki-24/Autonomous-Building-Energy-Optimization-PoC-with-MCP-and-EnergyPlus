@@ -1,0 +1,16 @@
+ ReadVarsESO
+ processing:C:\building-ai-poc\project2\models\working.rvi
+ input file:C:\building-ai-poc\project2\runs\run_1785152716380\eplusout.eso
+ output file:C:\building-ai-poc\project2\runs\run_1785152716380\eplusout.csv
+ getting all vars from:C:\building-ai-poc\project2\runs\run_1785152716380\eplusout.eso
+  number variables requested for output=          76
+ ReadVars Run Time=00hr 00min  0.17sec
+ ReadVarsESO program completed successfully.
+ ReadVarsESO
+ processing:C:\building-ai-poc\project2\models\working.mvi
+ input file:C:\building-ai-poc\project2\runs\run_1785152716380\eplusout.mtr
+ output file:C:\building-ai-poc\project2\runs\run_1785152716380\eplusmtr.csv
+ getting all vars from:C:\building-ai-poc\project2\runs\run_1785152716380\eplusout.mtr
+  number variables requested for output=          36
+ ReadVars Run Time=00hr 00min  0.08sec
+ ReadVarsESO program completed successfully.

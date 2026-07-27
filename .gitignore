@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+runs/*/eplusout.audit
+runs/*/eplusout.bnd
+runs/*/eplusout.eio
+runs/*/eplusout.mdd
+runs/*/eplusout.mtd
+runs/*/eplusout.rdd
+runs/*/eplusout.shd
+runs/*/eplusssz.csv
+runs/*/eplusszsizing.csv
+runs/*/sqlite.err
